@@ -5,35 +5,35 @@
       "name": "思辨者小明",
       "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=1",
       "email": "xiaoming@example.com",
-      "createdAt": "2026-05-18T05:33:48.527Z"
+      "createdAt": "2026-05-18T05:45:08.250Z"
     },
     {
       "id": 2,
       "name": "理性观察者",
       "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=2",
       "email": "observer@example.com",
-      "createdAt": "2026-05-19T01:33:48.527Z"
+      "createdAt": "2026-05-19T01:45:08.250Z"
     },
     {
       "id": 3,
       "name": "辩论爱好者",
       "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=3",
       "email": "debater@example.com",
-      "createdAt": "2026-05-19T21:33:48.527Z"
+      "createdAt": "2026-05-19T21:45:08.250Z"
     },
     {
       "id": 4,
       "name": "中立派",
       "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=4",
       "email": "neutral@example.com",
-      "createdAt": "2026-05-20T17:33:48.527Z"
+      "createdAt": "2026-05-20T17:45:08.250Z"
     },
     {
       "id": 5,
       "name": "逻辑控",
       "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=5",
       "email": "logic@example.com",
-      "createdAt": "2026-05-21T13:33:48.527Z"
+      "createdAt": "2026-05-21T13:45:08.250Z"
     }
   ],
   "tags": [
@@ -95,12 +95,12 @@
       "creatorId": 1,
       "status": "active",
       "duration": 1440,
-      "startTime": "2026-06-17T05:33:48.527Z",
-      "endTime": "2026-06-18T05:33:48.527Z",
+      "startTime": "2026-06-17T05:45:08.250Z",
+      "endTime": "2026-06-18T05:45:08.250Z",
       "proSupportCount": 156,
       "conSupportCount": 123,
       "winner": null,
-      "createdAt": "2026-06-17T04:33:48.527Z"
+      "createdAt": "2026-06-17T04:45:08.250Z"
     },
     {
       "id": 2,
@@ -110,12 +110,12 @@
       "creatorId": 2,
       "status": "active",
       "duration": 2880,
-      "startTime": "2026-06-16T17:33:48.527Z",
-      "endTime": "2026-06-18T17:33:48.527Z",
-      "proSupportCount": 234,
+      "startTime": "2026-06-16T17:45:08.250Z",
+      "endTime": "2026-06-18T17:45:08.250Z",
+      "proSupportCount": 235,
       "conSupportCount": 312,
       "winner": null,
-      "createdAt": "2026-06-16T16:33:48.527Z"
+      "createdAt": "2026-06-16T16:45:08.250Z"
     },
     {
       "id": 3,
@@ -125,12 +125,12 @@
       "creatorId": 3,
       "status": "ended",
       "duration": 720,
-      "startTime": "2026-06-15T05:33:48.527Z",
-      "endTime": "2026-06-15T17:33:48.527Z",
+      "startTime": "2026-06-15T05:45:08.250Z",
+      "endTime": "2026-06-15T17:45:08.250Z",
       "proSupportCount": 189,
       "conSupportCount": 167,
       "winner": "pro",
-      "createdAt": "2026-06-15T04:33:48.527Z"
+      "createdAt": "2026-06-15T04:45:08.250Z"
     },
     {
       "id": 4,
@@ -140,12 +140,12 @@
       "creatorId": 4,
       "status": "active",
       "duration": 4320,
-      "startTime": "2026-06-16T23:33:48.527Z",
-      "endTime": "2026-06-19T23:33:48.527Z",
+      "startTime": "2026-06-16T23:45:08.250Z",
+      "endTime": "2026-06-19T23:45:08.250Z",
       "proSupportCount": 89,
-      "conSupportCount": 145,
+      "conSupportCount": 146,
       "winner": null,
-      "createdAt": "2026-06-16T22:33:48.527Z"
+      "createdAt": "2026-06-16T22:45:08.250Z"
     },
     {
       "id": 5,
@@ -155,12 +155,12 @@
       "creatorId": 5,
       "status": "ended",
       "duration": 1440,
-      "startTime": "2026-06-14T05:33:48.527Z",
-      "endTime": "2026-06-15T05:33:48.527Z",
+      "startTime": "2026-06-14T05:45:08.250Z",
+      "endTime": "2026-06-15T05:45:08.250Z",
       "proSupportCount": 278,
       "conSupportCount": 245,
       "winner": "pro",
-      "createdAt": "2026-06-14T04:33:48.527Z"
+      "createdAt": "2026-06-14T04:45:08.250Z"
     }
   ],
   "opinions": [
@@ -176,7 +176,7 @@
       "referencedOpinionId": null,
       "referencedOpinion": null,
       "children": [],
-      "createdAt": "2026-06-17T05:03:48.527Z"
+      "createdAt": "2026-06-17T05:15:08.250Z"
     },
     {
       "id": 2,
@@ -190,7 +190,7 @@
       "referencedOpinionId": null,
       "referencedOpinion": null,
       "children": [],
-      "createdAt": "2026-06-17T05:08:48.527Z"
+      "createdAt": "2026-06-17T05:20:08.250Z"
     },
     {
       "id": 3,
@@ -204,7 +204,7 @@
       "referencedOpinionId": 2,
       "referencedOpinion": null,
       "children": [],
-      "createdAt": "2026-06-17T05:13:48.527Z"
+      "createdAt": "2026-06-17T05:25:08.250Z"
     },
     {
       "id": 4,
@@ -218,7 +218,7 @@
       "referencedOpinionId": null,
       "referencedOpinion": null,
       "children": [],
-      "createdAt": "2026-06-17T05:18:48.527Z"
+      "createdAt": "2026-06-17T05:30:08.250Z"
     },
     {
       "id": 5,
@@ -232,7 +232,7 @@
       "referencedOpinionId": 4,
       "referencedOpinion": null,
       "children": [],
-      "createdAt": "2026-06-17T05:23:48.527Z"
+      "createdAt": "2026-06-17T05:35:08.250Z"
     },
     {
       "id": 6,
@@ -240,13 +240,13 @@
       "userId": 1,
       "side": "pro",
       "content": "历史已经证明，每次技术革命都会淘汰旧工作，创造新工作。工业革命淘汰了大量手工业者，但创造了工厂工人、工程师等新职业。AI革命也一样，我们需要做的是教育体系改革，让人们适应新的工作形态。",
-      "likeCount": 89,
+      "likeCount": 90,
       "isHighlight": true,
       "parentId": null,
       "referencedOpinionId": null,
       "referencedOpinion": null,
       "children": [],
-      "createdAt": "2026-06-16T21:33:48.527Z"
+      "createdAt": "2026-06-16T21:45:08.250Z"
     },
     {
       "id": 7,
@@ -260,7 +260,7 @@
       "referencedOpinionId": null,
       "referencedOpinion": null,
       "children": [],
-      "createdAt": "2026-06-16T22:33:48.527Z"
+      "createdAt": "2026-06-16T22:45:08.250Z"
     },
     {
       "id": 8,
@@ -274,7 +274,7 @@
       "referencedOpinionId": 7,
       "referencedOpinion": null,
       "children": [],
-      "createdAt": "2026-06-16T23:33:48.527Z"
+      "createdAt": "2026-06-16T23:45:08.250Z"
     },
     {
       "id": 9,
@@ -288,7 +288,7 @@
       "referencedOpinionId": null,
       "referencedOpinion": null,
       "children": [],
-      "createdAt": "2026-06-15T13:33:48.527Z"
+      "createdAt": "2026-06-15T13:45:08.250Z"
     },
     {
       "id": 10,
@@ -302,7 +302,7 @@
       "referencedOpinionId": null,
       "referencedOpinion": null,
       "children": [],
-      "createdAt": "2026-06-15T14:33:48.527Z"
+      "createdAt": "2026-06-15T14:45:08.250Z"
     }
   ],
   "userDebateParticipation": [
@@ -310,146 +310,152 @@
       "userId": 2,
       "debateId": 1,
       "side": "pro",
-      "joinedAt": "2026-06-17T04:58:48.527Z"
+      "joinedAt": "2026-06-17T05:10:08.250Z"
     },
     {
       "userId": 3,
       "debateId": 1,
       "side": "con",
-      "joinedAt": "2026-06-17T05:03:48.527Z"
+      "joinedAt": "2026-06-17T05:15:08.250Z"
     },
     {
       "userId": 4,
       "debateId": 1,
       "side": "pro",
-      "joinedAt": "2026-06-17T05:08:48.527Z"
+      "joinedAt": "2026-06-17T05:20:08.250Z"
     },
     {
       "userId": 5,
       "debateId": 1,
       "side": "con",
-      "joinedAt": "2026-06-17T05:13:48.527Z"
+      "joinedAt": "2026-06-17T05:25:08.250Z"
     },
     {
       "userId": 1,
       "debateId": 2,
       "side": "pro",
-      "joinedAt": "2026-06-16T20:33:48.527Z"
+      "joinedAt": "2026-06-16T20:45:08.250Z"
     },
     {
       "userId": 4,
       "debateId": 2,
       "side": "con",
-      "joinedAt": "2026-06-16T21:33:48.527Z"
+      "joinedAt": "2026-06-16T21:45:08.250Z"
     },
     {
       "userId": 5,
       "debateId": 2,
       "side": "pro",
-      "joinedAt": "2026-06-16T22:33:48.527Z"
+      "joinedAt": "2026-06-16T22:45:08.250Z"
     },
     {
       "userId": 1,
       "debateId": 3,
       "side": "pro",
-      "joinedAt": "2026-06-15T11:33:48.527Z"
+      "joinedAt": "2026-06-15T11:45:08.250Z"
     },
     {
       "userId": 2,
       "debateId": 3,
       "side": "con",
-      "joinedAt": "2026-06-15T12:33:48.527Z"
+      "joinedAt": "2026-06-15T12:45:08.250Z"
     },
     {
       "userId": 4,
       "debateId": 4,
       "side": "con",
-      "joinedAt": "2026-06-17T00:33:48.527Z"
+      "joinedAt": "2026-06-17T00:45:08.250Z"
     },
     {
       "userId": 5,
       "debateId": 4,
       "side": "pro",
-      "joinedAt": "2026-06-17T01:33:48.527Z"
+      "joinedAt": "2026-06-17T01:45:08.250Z"
     },
     {
       "userId": 1,
       "debateId": 5,
       "side": "pro",
-      "joinedAt": "2026-06-14T07:33:48.527Z"
+      "joinedAt": "2026-06-14T07:45:08.250Z"
     },
     {
       "userId": 2,
       "debateId": 5,
       "side": "con",
-      "joinedAt": "2026-06-14T08:33:48.527Z"
+      "joinedAt": "2026-06-14T08:45:08.250Z"
+    },
+    {
+      "userId": 1,
+      "debateId": 4,
+      "side": "con",
+      "joinedAt": "2026-06-17T05:46:06.287Z"
     }
   ],
   "userTagFollow": [
     {
       "userId": 1,
       "tagId": 1,
-      "createdAt": "2026-05-23T05:33:48.527Z"
+      "createdAt": "2026-05-23T05:45:08.250Z"
     },
     {
       "userId": 1,
       "tagId": 6,
-      "createdAt": "2026-05-23T15:33:48.527Z"
+      "createdAt": "2026-05-23T15:45:08.250Z"
     },
     {
       "userId": 1,
       "tagId": 4,
-      "createdAt": "2026-05-24T01:33:48.527Z"
+      "createdAt": "2026-05-24T01:45:08.250Z"
     },
     {
       "userId": 2,
       "tagId": 2,
-      "createdAt": "2026-05-25T07:33:48.527Z"
+      "createdAt": "2026-05-25T07:45:08.250Z"
     },
     {
       "userId": 2,
       "tagId": 3,
-      "createdAt": "2026-05-25T17:33:48.527Z"
+      "createdAt": "2026-05-25T17:45:08.250Z"
     },
     {
       "userId": 3,
       "tagId": 1,
-      "createdAt": "2026-05-27T09:33:48.527Z"
+      "createdAt": "2026-05-27T09:45:08.250Z"
     },
     {
       "userId": 3,
       "tagId": 6,
-      "createdAt": "2026-05-27T19:33:48.527Z"
+      "createdAt": "2026-05-27T19:45:08.250Z"
     },
     {
       "userId": 3,
       "tagId": 7,
-      "createdAt": "2026-05-28T05:33:48.527Z"
+      "createdAt": "2026-05-28T05:45:08.250Z"
     },
     {
       "userId": 4,
       "tagId": 4,
-      "createdAt": "2026-05-29T11:33:48.527Z"
+      "createdAt": "2026-05-29T11:45:08.250Z"
     },
     {
       "userId": 4,
       "tagId": 8,
-      "createdAt": "2026-05-29T21:33:48.527Z"
+      "createdAt": "2026-05-29T21:45:08.250Z"
     },
     {
       "userId": 5,
       "tagId": 1,
-      "createdAt": "2026-05-31T13:33:48.527Z"
+      "createdAt": "2026-05-31T13:45:08.250Z"
     },
     {
       "userId": 5,
       "tagId": 3,
-      "createdAt": "2026-05-31T23:33:48.527Z"
+      "createdAt": "2026-05-31T23:45:08.250Z"
     },
     {
       "userId": 5,
       "tagId": 8,
-      "createdAt": "2026-06-01T09:33:48.527Z"
+      "createdAt": "2026-06-01T09:45:08.250Z"
     }
   ],
   "debateTag": [
@@ -498,87 +504,92 @@
     {
       "opinionId": 1,
       "userId": 3,
-      "createdAt": "2026-06-17T05:05:48.527Z"
+      "createdAt": "2026-06-17T05:17:08.250Z"
     },
     {
       "opinionId": 1,
       "userId": 4,
-      "createdAt": "2026-06-17T05:06:48.527Z"
+      "createdAt": "2026-06-17T05:18:08.250Z"
     },
     {
       "opinionId": 1,
       "userId": 5,
-      "createdAt": "2026-06-17T05:07:48.527Z"
+      "createdAt": "2026-06-17T05:19:08.250Z"
     },
     {
       "opinionId": 2,
       "userId": 1,
-      "createdAt": "2026-06-17T05:10:48.527Z"
+      "createdAt": "2026-06-17T05:22:08.250Z"
     },
     {
       "opinionId": 2,
       "userId": 5,
-      "createdAt": "2026-06-17T05:11:48.527Z"
+      "createdAt": "2026-06-17T05:23:08.250Z"
     },
     {
       "opinionId": 3,
       "userId": 1,
-      "createdAt": "2026-06-17T05:15:48.527Z"
+      "createdAt": "2026-06-17T05:27:08.250Z"
     },
     {
       "opinionId": 3,
       "userId": 2,
-      "createdAt": "2026-06-17T05:16:48.527Z"
+      "createdAt": "2026-06-17T05:28:08.250Z"
     },
     {
       "opinionId": 6,
       "userId": 2,
-      "createdAt": "2026-06-16T22:33:48.527Z"
+      "createdAt": "2026-06-16T22:45:08.250Z"
     },
     {
       "opinionId": 6,
       "userId": 3,
-      "createdAt": "2026-06-16T23:03:48.527Z"
+      "createdAt": "2026-06-16T23:15:08.250Z"
     },
     {
       "opinionId": 6,
       "userId": 5,
-      "createdAt": "2026-06-16T23:33:48.527Z"
+      "createdAt": "2026-06-16T23:45:08.250Z"
     },
     {
       "opinionId": 7,
       "userId": 1,
-      "createdAt": "2026-06-16T23:33:48.527Z"
+      "createdAt": "2026-06-16T23:45:08.250Z"
     },
     {
       "opinionId": 7,
       "userId": 3,
-      "createdAt": "2026-06-17T00:03:48.527Z"
+      "createdAt": "2026-06-17T00:15:08.250Z"
     },
     {
       "opinionId": 9,
       "userId": 2,
-      "createdAt": "2026-06-15T15:33:48.527Z"
+      "createdAt": "2026-06-15T15:45:08.250Z"
     },
     {
       "opinionId": 9,
       "userId": 4,
-      "createdAt": "2026-06-15T16:33:48.527Z"
+      "createdAt": "2026-06-15T16:45:08.250Z"
     },
     {
       "opinionId": 9,
       "userId": 5,
-      "createdAt": "2026-06-15T17:33:48.527Z"
+      "createdAt": "2026-06-15T17:45:08.250Z"
     },
     {
       "opinionId": 10,
       "userId": 1,
-      "createdAt": "2026-06-15T15:33:48.527Z"
+      "createdAt": "2026-06-15T15:45:08.250Z"
     },
     {
       "opinionId": 10,
       "userId": 3,
-      "createdAt": "2026-06-15T16:33:48.527Z"
+      "createdAt": "2026-06-15T16:45:08.250Z"
+    },
+    {
+      "opinionId": 6,
+      "userId": 1,
+      "createdAt": "2026-06-17T05:46:42.010Z"
     }
   ],
   "invitations": []

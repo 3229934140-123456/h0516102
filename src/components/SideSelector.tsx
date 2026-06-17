@@ -28,12 +28,10 @@ export const SideSelector: React.FC<SideSelectorProps> = ({ debate, onSelect }) 
         setSelectedSide(side);
         setUserParticipation(debate.id, response.data.data);
 
-        const updatedDebate = {
-          ...debate,
-          proSupportCount: side === 'pro' ? debate.proSupportCount + 1 : debate.proSupportCount,
-          conSupportCount: side === 'con' ? debate.conSupportCount + 1 : debate.conSupportCount,
-        };
-        updateDebate(updatedDebate);
+        const freshDebateRes = await debateApi.getDebateById(debate.id);
+        if (freshDebateRes.data.success && freshDebateRes.data.data) {
+          updateDebate(freshDebateRes.data.data);
+        }
 
         if (onSelect) {
           onSelect(side);

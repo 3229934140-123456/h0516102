@@ -144,20 +144,30 @@ export const DebateDetailPage: React.FC<DebateDetailPageProps> = () => {
     }
   };
 
-  const handleOpinionSuccess = async () => {
+  const refreshAllDebateData = async () => {
     if (!currentDebate) return;
     try {
-      const res = await opinionApi.getOpinions(currentDebate.id);
-      if (res.data.success) {
-        setOpinions(res.data.data || []);
+      const [opinionsRes, statsRes, debateRes] = await Promise.all([
+        opinionApi.getOpinions(currentDebate.id),
+        debateApi.getDebateStats(currentDebate.id),
+        debateApi.getDebateById(currentDebate.id),
+      ]);
+      if (opinionsRes.data.success) {
+        setOpinions(opinionsRes.data.data || []);
       }
-      const statsRes = await debateApi.getDebateStats(currentDebate.id);
       if (statsRes.data.success) {
         setStats(statsRes.data.data);
       }
+      if (debateRes.data.success && debateRes.data.data) {
+        setCurrentDebate(debateRes.data.data);
+      }
     } catch (err) {
-      console.error('Failed to refresh opinions:', err);
+      console.error('Failed to refresh debate data:', err);
     }
+  };
+
+  const handleOpinionSuccess = async () => {
+    await refreshAllDebateData();
   };
 
   const proOpinions = opinions.filter((o) => o.side === 'pro' && !o.parentId);
@@ -335,7 +345,7 @@ export const DebateDetailPage: React.FC<DebateDetailPageProps> = () => {
                 ) : (
                   <div className="space-y-4">
                     {proOpinions.map((opinion) => (
-                      <OpinionNode key={opinion.id} opinion={opinion} depth={0} />
+                      <OpinionNode key={opinion.id} opinion={opinion} depth={0} onLikeSuccess={refreshAllDebateData} />
                     ))}
                   </div>
                 )}
@@ -357,7 +367,7 @@ export const DebateDetailPage: React.FC<DebateDetailPageProps> = () => {
                 ) : (
                   <div className="space-y-4">
                     {conOpinions.map((opinion) => (
-                      <OpinionNode key={opinion.id} opinion={opinion} depth={0} />
+                      <OpinionNode key={opinion.id} opinion={opinion} depth={0} onLikeSuccess={refreshAllDebateData} />
                     ))}
                   </div>
                 )}

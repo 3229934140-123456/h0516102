@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Flame, TrendingUp, Bell, Loader2, AlertCircle } from 'lucide-react';
 import type { Debate, Tag } from '../../shared/types';
 import { useAppStore } from '@/store/useAppStore';
-import { debateApi, tagApi } from '@/api/client';
+import { debateApi, tagApi, userApi } from '@/api/client';
 import { Layout } from '@/components/Layout';
 import { DebateCard } from '@/components/DebateCard';
 import { TagChip } from '@/components/TagChip';
@@ -70,10 +70,9 @@ export const HomePage: React.FC<HomePageProps> = () => {
     if (currentUser) {
       const fetchFollowingTags = async () => {
         try {
-          const res = await tagApi.getAllTags();
+          const res = await userApi.getFollowingTags(currentUser.id);
           if (res.data.success) {
-            const allTags = res.data.data || [];
-            setFollowingTags(allTags.slice(0, 3));
+            setFollowingTags(res.data.data || []);
           }
         } catch (err) {
           console.error('Failed to fetch following tags:', err);

@@ -9,9 +9,10 @@ interface OpinionNodeProps {
   opinion: Opinion;
   depth?: number;
   onReply?: (opinion: Opinion) => void;
+  onLikeSuccess?: () => void;
 }
 
-export const OpinionNode: React.FC<OpinionNodeProps> = ({ opinion, depth = 0, onReply }) => {
+export const OpinionNode: React.FC<OpinionNodeProps> = ({ opinion, depth = 0, onReply, onLikeSuccess }) => {
   const { currentUser, likedOpinions, setLiked, updateOpinion, setReplyToOpinion } = useAppStore();
   const [showChildren, setShowChildren] = useState(true);
   const [isLikeLoading, setIsLikeLoading] = useState(false);
@@ -29,6 +30,9 @@ export const OpinionNode: React.FC<OpinionNodeProps> = ({ opinion, depth = 0, on
       if (response.data.success) {
         setLiked(opinion.id, response.data.data.liked);
         updateOpinion(opinion.id, { likeCount: response.data.data.likeCount });
+        if (onLikeSuccess) {
+          onLikeSuccess();
+        }
       }
     } catch (error) {
       console.error('Failed to like opinion:', error);
@@ -156,6 +160,7 @@ export const OpinionNode: React.FC<OpinionNodeProps> = ({ opinion, depth = 0, on
                   opinion={child}
                   depth={depth + 1}
                   onReply={onReply}
+                  onLikeSuccess={onLikeSuccess}
                 />
               ))}
             </div>

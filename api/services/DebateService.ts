@@ -57,7 +57,7 @@ export class DebateService {
     const followingTags = userRepository.getFollowingTags(userId);
     const tagIds = followingTags.map(t => t.id);
     if (tagIds.length === 0) {
-      return this.getDebates({ status: 'active', sortBy: 'popular', pageSize: 10 }).debates;
+      return [];
     }
     return debateRepository.getDebatesByTagIds(tagIds);
   }
@@ -92,14 +92,20 @@ export class DebateService {
       return count;
     };
 
+    const proCount = countOpinions(proOpinions);
+    const conCount = countOpinions(conOpinions);
+    const totalCount = proCount + conCount;
+
     const highlights = opinionRepository.getHighlightOpinions(debateId);
 
     return {
       debate,
       totalProSupport: debate.proSupportCount,
       totalConSupport: debate.conSupportCount,
-      proOpinionCount: countOpinions(proOpinions),
-      conOpinionCount: countOpinions(conOpinions),
+      totalSupport: debate.proSupportCount + debate.conSupportCount,
+      proOpinionCount: proCount,
+      conOpinionCount: conCount,
+      totalOpinionCount: totalCount,
       highlightOpinions: highlights,
       topProOpinions: opinionRepository.getTopOpinions(debateId, 'pro', 3),
       topConOpinions: opinionRepository.getTopOpinions(debateId, 'con', 3),

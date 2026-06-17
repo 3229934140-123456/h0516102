@@ -78,6 +78,7 @@ export class OpinionRepository {
       db.removeOpinionLike(opinionId, userId);
       const newCount = Math.max(0, opinion.likeCount - 1);
       this.update(opinionId, { likeCount: newCount });
+      debateRepository.updateSupportCount(opinion.debateId, opinion.side, -1);
       if (newCount >= 50) {
         this.update(opinionId, { isHighlight: true });
       }
@@ -87,6 +88,7 @@ export class OpinionRepository {
       db.addOpinionLike(like);
       const newCount = opinion.likeCount + 1;
       this.update(opinionId, { likeCount: newCount });
+      debateRepository.updateSupportCount(opinion.debateId, opinion.side, 1);
       if (newCount >= 50) {
         this.update(opinionId, { isHighlight: true });
       }

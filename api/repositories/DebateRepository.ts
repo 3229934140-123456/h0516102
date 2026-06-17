@@ -109,7 +109,10 @@ export class DebateRepository {
       joinedAt: new Date().toISOString(),
     };
 
-    return db.addUserDebateParticipation(participation);
+    const saved = db.addUserDebateParticipation(participation);
+    this.updateSupportCount(debateId, side, 1);
+
+    return saved;
   }
 
   getUserParticipation(userId: number, debateId: number): UserDebateParticipation | undefined {
